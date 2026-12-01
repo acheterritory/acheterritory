@@ -4,8 +4,11 @@
   <img src="https://img.shields.io/badge/ 19, female,she/him,pan-darkred?style=flat-square" /> <br> i am rlly into music, and im in uni. <br> huge utmv fan, it's like, the only fandom i'm in <br> i hang out at docks ocasionally, but UTMV area's my spot. <br> i like coding rentries/githubs, drawing, music, videogames, and literature. lavender's my fav flower.
  
   [my strawpage](https://carouselslash.straw.page)
- 
-<details>
-  <summary>boundaries</summary>
-  <br> minors <17 to 15 can only int w me IN A PUBLIC SETTING/SERVER, not in my dms> <br> only flirt w me if ur an adult, joke or not. i may flirt first, but say if you don't wanna.
-</details>
+</p>
+</p>
+</p> considering i'm mostly on safe, minors <17 to 15 can only int w me IN A PUBLIC SERVER, <br> and on discord still in a public server and not in my dms> <br> only flirt w me if ur an adult, joke or not. i may flirt first, but say if you don't wanna.
+
+</p> <br>
+</p> <br>
+</p>
+<p align="right"> I love horror games and my fav youtber is JAY. i haven't roleplayed in a while. i like tweening. <br> you can cuddle, kiss, boop, idc. just ask for inspo if you plan on smth. <br> i have symptoms, not even a disorder. not called one at least? but yeah, disclaimer person w psychosis. take your meds jokes can get annoyin. sorry to the friends who know already, just the new ones gotta know.
