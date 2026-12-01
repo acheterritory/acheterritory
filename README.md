@@ -10,4 +10,4 @@
 </p> <br>
 </p> <br>
 </p>
-<p align="right"> I love horror games and my fav youtber is JAY. i haven't roleplayed in a while. i like tweening. <br> you can cuddle, kiss, boop, idc. just ask for inspo if you plan on smth. <br> i have symptoms, not even a disorder. not called one at least? but yeah, disclaimer person w psychosis. take your meds jokes can get annoyin. sorry to the friends who know already, just the new ones gotta know.
+<p align="right"> I love horror games and my fav youtber is JAY. i haven't roleplayed in a while. i like tweening. <br> you can cuddle, kiss, boop, idc. just ask for inspo if you plan on smth. <br>
