@@ -14,3 +14,4 @@
 </p>
 <p align="right"> I love horror games and my fav youtber is JAY. i haven't roleplayed in a while. i like tweening. <br> you can cuddle, kiss, boop, idc. just ask for inspo if you plan on smth. <br>
 **
+
