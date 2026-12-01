@@ -7,5 +7,5 @@
  
 <details>
   <summary>boundaries</summary>
-  <br> minors <17 can only int w me IN A PUBLIC SETTING/SERVER, not in my dms>
+  <br> minors <17 to 15 can only int w me IN A PUBLIC SETTING/SERVER, not in my dms> <br> only flirt w me if ur an adult, joke or not. i may flirt first, but say if you don't wanna.
 </details>
